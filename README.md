@@ -12,6 +12,8 @@ no upload, no internet needed. Your photos never leave your computer.
 
 ## Use it
 
+This software is provided 'as is', without warranty, to the extent permitted by applicable law. See the included LICENSE for the disclaimer of warranty and limitation of liability. This notice does not limit any rights that cannot be waived under applicable law.
+
 Double-click TwinPic.exe. A window opens in your browser - it is still
 only this computer; the page talks to the app, never to the internet.
 
